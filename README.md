@@ -20,6 +20,24 @@ Tenho me dedicado ao estudo de programação, principalmente Python, buscando de
 
 Em breve, meus principais projetos serão apresentados nesta seção, com suas respectivas descrições, tecnologias utilizadas e links para os repositórios.
 
+
+
+
+## Projetos em Destaque
+
+### Sistema Escolar
+Sistema de gerenciamento escolar desenvolvido em Python, com funcionalidades para cadastro de alunos, registro de notas e geração automatizada de boletins em PDF.
+
+**Tecnologias:** Python, CSV e ReportLab.
+
+🔗 [Visualizar repositório](https://github.com/samuel-lima-H7/Sistema_Escolar)
+
+### Projeto Cronograma
+Sistema de organização e automação de tarefas desenvolvido em Python. Utiliza arquivos CSV para armazenar compromissos e GitHub Actions para programar o envio diário de notificações por e-mail.
+
+**Tecnologias:** Python, CSV, GitHub Actions e SMTP.
+
+🔗 [Visualizar repositório](https://github.com/samuel-lima-H7/Projeto_Cronograma)
 ## Objetivos profissionais
 
 Aprofundar meus conhecimentos em desenvolvimento de software, Engenharia de Dados e Arquitetura de Dados.
